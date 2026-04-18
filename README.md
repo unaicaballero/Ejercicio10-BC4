@@ -1,0 +1,1 @@
+Para este ejercicio tenemos que introdducir el numero de empleados que quiera la persona y posteriormente le pedimos los valores de los distintos empleados. Ademas nos pide que desactivemos el commit automatico para guardarlo en este caso en caso de fallo vamos a realizar un rollback.
